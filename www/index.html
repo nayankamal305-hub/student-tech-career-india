@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1d4ed8" />
+<title>Student Tech & Career India</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="bar">
+  <h1 id="appTitle">Student Tech & Career India</h1>
+  <div class="bar-actions">
+    <button id="btnSearch" aria-label="Search">&#128269;</button>
+    <button id="btnSaved" aria-label="Saved">&#9733;</button>
+    <button id="btnRefresh" aria-label="Refresh">&#8635;</button>
+  </div>
+</header>
+<div id="offline" class="offline hidden">You are offline. Showing saved articles.</div>
+<div id="searchRow" class="searchrow hidden"><input id="q" type="search" placeholder="Search" /></div>
+<nav id="cats" class="cats"></nav>
+<main id="list" class="list"></main>
+<p id="empty" class="empty hidden">No articles found.</p>
+<footer class="foot"><a href="privacy.html">Privacy policy</a> &middot; <a id="webLink" href="https://studenttechcareerindia.blogspot.com" target="_blank" rel="noopener">Website</a></footer>
+
+<section id="reader" class="reader hidden">
+  <div class="rbar">
+    <button id="rBack">&#8592;</button>
+    <div class="bar-actions">
+      <button id="rSave" aria-label="Save">&#9734;</button>
+      <button id="rShare" aria-label="Share">&#10150;</button>
+      <button id="rSmaller">A-</button><button id="rBigger">A+</button>
+    </div>
+  </div>
+  <article id="art"></article>
+</section>
+<script src="app.js"></script>
+</body></html>

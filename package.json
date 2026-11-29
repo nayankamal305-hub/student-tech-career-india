@@ -1,0 +1,14 @@
+{
+  "name": "student-tech-career-india",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Tech & Career India blog reader (Android, offline)",
+  "scripts": {},
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/core": "^7.4.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.4"
+  }
+}

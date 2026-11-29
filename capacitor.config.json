@@ -1,0 +1,11 @@
+{
+  "appId": "in.studenttechcareer.app",
+  "appName": "Student Tech & Career India",
+  "webDir": "www",
+  "backgroundColor": "#1d4ed8",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
